@@ -70,7 +70,7 @@ Se deben tener en cuenta elementos tales como:
 ====
 
 *[Aquí se expondrán las posibles soluciones técnicas o finales propuestas como implementación de la tarea, según el diseño definido.]*
---- 
+
 
  Relación con el entorno 
 ===
