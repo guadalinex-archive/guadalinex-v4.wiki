@@ -67,7 +67,7 @@ No se implementará ninguna nueva función, simplemente se adaptará el sistema 
 
  * Depende del kernel y del initramfs
  * Se necesitan los modulos para el kernel de squashfs y unionfs
- * Si cambiara mucho la estructura o nomenclatura de los ficheros podría requerir cambios en el [development_spec_live_instaler|Instalador live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_live_instaler|Instalador_live-%5BGuadalinex-V4%5D).
+ * Si cambiara mucho la estructura o nomenclatura de los ficheros podría requerir cambios en el [Instalador live](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_live_instaler_%7C_Instalador_Live-%5BGuadalinex-V4%5D).
 
 --- 
 
