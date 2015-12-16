@@ -96,7 +96,7 @@ Para transformar los certificados entre varios formatos (DER, PEM, P12) nos vale
  Documentación relevante 
 ===
 
- * Mirar [[http:open.itworld.com/5037/book_050425firefoxhacks/page_1.html|Chapter 2: Security]], concretamente el hack #17, de **Firefox Hacks** para una explicación de cómo manejar los certificados de Firefox desde la línea de comandos.
+ * Mirar [Chapter 2: Security](http:open.itworld.com/5037/book_050425firefoxhacks/page_1.html|), concretamente el hack #17, de **Firefox Hacks** para una explicación de cómo manejar los certificados de Firefox desde la línea de comandos.
  * [NSS Security Tools](http:www.mozilla.org/projects/security/pki/nss/tools/index.html)
  * ''signtool'' ([doc](http:docs.sun.com/source/816-5531-10/app_sign.htm|)) y ''certutil'' ([doc](http:www.mozilla.org/projects/security/pki/nss/tools/certutil.html|)) están dentro del ''paquete libnss3-tools (dentro del repositorio Universe)''
  * [Certificados FNMT en Linux Mini-HOWTO](http:oasis.dit.upm.es/~jantonio/firmadigital/)
