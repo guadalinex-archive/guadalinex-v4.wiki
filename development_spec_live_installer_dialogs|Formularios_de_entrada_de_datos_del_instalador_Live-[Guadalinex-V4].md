@@ -84,14 +84,14 @@ TODO
  Relación con el entorno 
 ===
 
- * Depende del *backend* del [Development Spec Live Installer|instalador live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/Development_Spec_Live_Installer|instalador_live-%5BGuadalinex-V4%5D)
- * Debe ser compatible con otros métodos de entrada de datos al backend, tipo ''pressed'', [System Spec Net Installer|Instalador en red](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/System_Spec_Net_Installer|Instalador_en_red-%5BGuadalinex-V4%5D), etc.
+ * Depende del *backend* del [instalador live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/Development_Spec_Live_Installer|instalador_live-%5BGuadalinex-V4%5D)
+ * Debe ser compatible con otros métodos de entrada de datos al backend, tipo ''pressed'', [Instalador en red](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/System_Spec_Net_Installer|Instalador_en_red-%5BGuadalinex-V4%5D), etc.
 
 ---
 
  Otros elementos a tener en cuenta 
 ===
 
- * Debe reaprovecharse lo más posible del [[https:*wiki.ubuntu.com/Ubiquity|Ubiquity]]
+ * Debe reaprovecharse lo más posible del [[https://wiki.ubuntu.com/Ubiquity|Ubiquity]]
 
 ---
