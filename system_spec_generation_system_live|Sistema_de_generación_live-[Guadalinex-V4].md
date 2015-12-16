@@ -4,7 +4,7 @@
  * **Coordinación**: Carlos Parra Camargo
  * **Responsable**: Juanje ojeda
  * **Implicados**: 
- * **Dependencias**: [system_spec_generation_system|Sistema de generación](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_generation_system|Sistema_de_generación-%5BGuadalinex-V4%5D)
+ * **Dependencias**: [Sistema de generación](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_generation_system|Sistema_de_generación-%5BGuadalinex-V4%5D)
  * **Categoría[s]**: Instalador-Live, Live, Sistema de generación
  * **Estado**: Validado
 
