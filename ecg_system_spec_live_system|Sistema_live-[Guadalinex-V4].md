@@ -4,7 +4,7 @@
  * **Coordinación**: Carlos Parra Camargo
  * **Responsable**: Juanje Ojeda
  * **Implicados**: 
- * **Dependencias**: [system_spec_generation_system_live|Sistema de generación live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_generation_system_live|Sistema_de_generación_live-%5BGuadalinex-V4%5D)
+ * **Dependencias**: [Sistema de generación live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_generation_system_live|Sistema_de_generación_live-%5BGuadalinex-V4%5D)
  * **Categoría[s]**: Live
  * **Estado**: Validado
 
@@ -60,7 +60,7 @@ No se implementará ninguna nueva función, simplemente se adaptará el sistema 
 ====
 
 *[Aquí se expondrán las posibles soluciones técnicas o finales propuestas como implementación de la tarea, según el diseño definido.]*
---- 
+
 
  Relación con el entorno 
 ===
