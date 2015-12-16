@@ -30,7 +30,7 @@ A continuación, hay una lista preliminar de los temas de debate que se van a tr
  * **Mejoras en Hermes** (1 sesión)
    * [Mejora selección de actores](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_actor_select|Mejora_selección_de_actores-%5BGuadalinex-V4%5D)
    * [Nuevo Hardware](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_new_hardware|Nuevo_Hardware-%5BGuadalinex-V4%5D)
-   * [Internacionalización](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_int|Internacionalización-%5BGuadalinex-V4%5D)
+   * [Internacionalización](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/Internacionalizaci%C3%B3n-%5BGuadalinex-V4%5D)
  * **Colaboración entre distribuciones** (2 sesiones)
    * [Integración entre Guadalinex y Ubuntu](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/common_spec_guadalinex_ubuntu_integration|Integración_entre_Guadalinex_y_Ubuntu-%5BGuadalinex-V4%5D)
    * [Colaboración con otras distribuciones](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/common_spec_collaboration|Colaboración_con_otras_distribuciones-%5BGuadalinex-V4%5D)
