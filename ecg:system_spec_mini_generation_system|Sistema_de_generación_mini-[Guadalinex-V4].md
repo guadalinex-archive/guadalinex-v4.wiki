@@ -4,7 +4,7 @@
  * **Coordinación**: Carlos Parra Camargo
  * **Responsable**: Carlos Parra Camargo
  * **Implicados**: 
- * **Dependencias**: [system_spec_generation_system_no_live|Sistema de generación no-live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_generation_system_no_live|Sistema_de_generación_no-live-%5BGuadalinex-V4%5D)
+ * **Dependencias**: [Sistema de generación no-live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_generation_system_no_live|Sistema_de_generación_no-live-%5BGuadalinex-V4%5D)
  * **Categoría[s]**: Sistema de generación.
  * **Estado**: Validado
 
