@@ -4,7 +4,7 @@
  * **Coordinación**: Carlos Parra Camargo
  * **Responsable**: Ernesto Revilla Derksen
  * **Implicados**: Ernesto Revilla Derksen, Gabriel Rodríguez Alberich
- * **Dependencias**: [Selección de aplicaciones](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/system_spec_apps_selection%7CSelecci%C3%B3n_de_aplicaciones-%5BGuadalinex-V4%5D), [common_spec_user_guide|Guía de usuario]((https://github.com/junta-de-andalucia/guadalinex-v4/wiki/common_spec_user_guide%7CGuia_de_usuario-%5BGuadalinex-V4%5D))
+ * **Dependencias**: [Selección de aplicaciones](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/system_spec_apps_selection%7CSelecci%C3%B3n_de_aplicaciones-%5BGuadalinex-V4%5D), [Guía de usuario](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/common_spec_user_guide%7CGuia_de_usuario-%5BGuadalinex-V4%5D)
  * **Categoría[s]**: Escritorio, Paquetería
  * **Estado**: Validado
 
