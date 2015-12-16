@@ -62,11 +62,11 @@ Además, se han detectado algunas carencias o nuevas necesidades que es necesari
 No se pretende rediseñar ni reimplementar el instalador, simplemente adaptar algunos nuevos requerimientos al instalador ya existente en Ubuntu, basado en la anterior versión desarrollada para Guadalinex v3.
 
 Dichos requerimientos no son otros que los especificados en las siguientes tareas:
- * [development_spec_live_installer_partitioner|Sistema de particionado](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_live_installer_partitioner|Sistema_de_particionado-%5BGuadalinex-V4%5D)
- * [development_spec_live_installer_dialogs|Formularios de entrada de datos del instalador Live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_live_installer_dialogs|Formularios_de_entrada_de_datos_del_instalador_Live-%5BGuadalinex-V4%5D)
- * [development_spec_live_installer_accesibility_support|Soporte de accesibilidad](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_live_installer_accesibility_support|Soporte_de_accesibilidad-%5BGuadalinex-V4%5D)
- * [development_spec_live_installer_disk_description|Descripción del disco](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_live_installer_disk_description|Descripción_del_disco-%5BGuadalinex-V4%5D)
- * [development_spec_live_installer_net_config|Configuración de la red](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/development_spec_live_installer_net_config|Configuración_de_la_red-%5BGuadalinex-V4%5D)
+ * [Sistema de particionado](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_live_installer_partitioner%7CSistema_de_particionado-%5BGuadalinex-V4%5D)
+ * [Formularios de entrada de datos del instalador Live](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_live_installer_dialogs%7CFormularios_de_entrada_de_datos_del_instalador_Live-%5BGuadalinex-V4%5D)
+ * [Soporte de accesibilidad](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/ecgdevelopment_spec_live_installer_accesibility_support%7CSoporteAccesibilidad-%5BGuadalinex-V4%5D)
+ * [Descripción del disco](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_live_installer_disk_description%7CDescripci%C3%B3n_del_disco-%5BGuadalinex-V4%5D)
+ * [Configuración de la red](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_live_installer_net_config%7CConfiguraci%C3%B3n_de_la_red-%5BGuadalinex-V4%5D)
 
 
  Implementación 
