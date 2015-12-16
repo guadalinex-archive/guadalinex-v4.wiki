@@ -4,7 +4,7 @@
  * **Coordinación**: Carlos Parra Camargo
  * **Responsable**: Juanje Ojeda
  * **Implicados**: 
- * **Dependencias**: [system_spec_accesibility|Accesibilidad (recomendaciones generales)](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_accesibility|Accesibilidad_(recomendaciones_generales)-%5BGuadalinex-V4%5D)
+ * **Dependencias**: [Accesibilidad (recomendaciones generales)](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_spec_accesibility|Accesibilidad_(recomendaciones_generales)-%5BGuadalinex-V4%5D)
  * **Categoría[s]**: Instalador-Live, Instalador-NoLive, Escritorio, Accesibilidad
  * **Estado**: Validado
 
