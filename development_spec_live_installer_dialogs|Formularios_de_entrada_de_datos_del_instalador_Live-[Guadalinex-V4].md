@@ -4,7 +4,7 @@
  * **Coordinación**: Gumersindo Coronel
  * **Responsable**: Juanje Ojeda
  * **Implicados**:
- * **Dependencias**: [Sistema de Accesibilidad](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/system_Spec_Accesibility_System|Sistema_de_Accesibilidad-%5BGuadalinex-V4%5D)
+ * **Dependencias**: [Sistema de Accesibilidad](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/ecg:system_spec_accesibility_system%7CSistema_de_accesibilidad-%5BGuadalinex-V4%5D)
  * **Categoría[s]**: Instalador-Live, Live, Escritorio, Accesibilidad
  * **Estado**: Validado
 
@@ -84,7 +84,7 @@ TODO
  Relación con el entorno 
 ===
 
- * Depende del *backend* del [instalador live](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/Development_Spec_Live_Installer|instalador_live-%5BGuadalinex-V4%5D)
+ * Depende del *backend* del [instalador live](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_live_instaler_%7C_Instalador_Live-%5BGuadalinex-V4%5D)
  * Debe ser compatible con otros métodos de entrada de datos al backend, tipo ''pressed'', [Instalador en red](https://github.com/junta-de-andalucia/Guadalinex-V4/wiki/System_Spec_Net_Installer|Instalador_en_red-%5BGuadalinex-V4%5D), etc.
 
 ---
@@ -92,6 +92,6 @@ TODO
  Otros elementos a tener en cuenta 
 ===
 
- * Debe reaprovecharse lo más posible del [[https://wiki.ubuntu.com/Ubiquity|Ubiquity]]
+ * Debe reaprovecharse lo más posible del [Ubiquity](https://wiki.ubuntu.com/Ubiquity|)
 
 ---
