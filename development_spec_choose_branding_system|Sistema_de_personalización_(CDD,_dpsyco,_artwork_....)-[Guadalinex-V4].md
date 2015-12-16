@@ -94,14 +94,14 @@ Esta división puede resultar útil debido a que los aspectos de más bajo nivel
  Implementación 
 ====
 
-*[Aquí se expondrán las posibles soluciones técnicas o finales propuestas como implementación de la tarea, según el diseño definido.]*
---- 
+* Aquí se expondrán las posibles soluciones técnicas o finales propuestas como implementación de la tarea, según el diseño definido.*
+
 
  Relación con el entorno 
 ===
 
-*[Describir cómo afecta esta tarea a otros elementos del sistema (kernel, otros paquetes, sistema de instalación), o cómo afecta esta tarea a otros elementos. Estén estos contenidos en especificaciones o no]*
---- 
+* Describir cómo afecta esta tarea a otros elementos del sistema (kernel, otros paquetes, sistema de instalación), o cómo afecta esta tarea a otros elementos. Estén estos contenidos en especificaciones o no*
+
 
  Otros elementos a tener en cuenta 
 ===
