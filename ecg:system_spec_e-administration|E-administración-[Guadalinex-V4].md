@@ -96,18 +96,18 @@ Para transformar los certificados entre varios formatos (DER, PEM, P12) nos vale
  Documentación relevante 
 ===
 
- * Mirar [[http:open.itworld.com/5037/book_050425firefoxhacks/page_1.html|Chapter 2: Security]], concretamente el hack #17, de **Firefox Hacks** para una explicación de cómo manejar los certificados de Firefox desde la línea de comandos.
- * [[http:www.mozilla.org/projects/security/pki/nss/tools/index.html|NSS Security Tools]]
- * ''signtool'' ([[http:docs.sun.com/source/816-5531-10/app_sign.htm|doc]]) y ''certutil'' ([[http:www.mozilla.org/projects/security/pki/nss/tools/certutil.html|doc]]) están dentro del ''paquete libnss3-tools (dentro del repositorio Universe)''
- * [[http:oasis.dit.upm.es/~jantonio/firmadigital/|Certificados FNMT en Linux Mini-HOWTO]]
- * [[http:vradick.blogspot.com/2006/04/uso-prctico-de-certificado-digital.html|La morada de Vradick: Uso práctico de un certificado digital]]
- * [[http:vradick.blogspot.com/2006/01/utilizar-tarjeta-criptogrfica-en.html|Utilizar tarjeta criptográfica en GNU/Linux]]
- * [[http:vradick.blogspot.com/2006/01/instalar-driver-omnikey-cardman-2020.html|Instalar driver Omnikey CardMan 2020 usb]]
- * [[http:www.c3po.es/pv_ltc31.html|Instalación lectores C3PO en Linux]]
- * [[http:opensc-ceres.software-libre.org/|OpenSC-Ceres]]
- * [[http:www.kriptopolis.org/node/2399|Opinión de OpenSC-Ceres y FNMT con GNU/Linux]]
- * [[http:oasis.dit.upm.es/~jantonio/opensc-ceres/|Sitio alternativo para descargar OpenSC-Ceres]]
- * [[http:www.dnielectronico.es/descargas/PKCS11_para_Sistemas_Unix/index.html|Soporte GNU/Linux para e-DNI en Ministerio Interior]]
+ * Mirar [Chapter 2: Security](http:open.itworld.com/5037/book_050425firefoxhacks/page_1.html), concretamente el hack #17, de **Firefox Hacks** para una explicación de cómo manejar los certificados de Firefox desde la línea de comandos.
+ * [NSS Security Tools](http:www.mozilla.org/projects/security/pki/nss/tools/index.html)
+ * ''signtool'' ([doc](http:docs.sun.com/source/816-5531-10/app_sign.htm)) y ''certutil'' ([doc](http:www.mozilla.org/projects/security/pki/nss/tools/certutil.html)) están dentro del ''paquete libnss3-tools (dentro del repositorio Universe)''
+ * [Certificados FNMT en Linux Mini-HOWTO](http:oasis.dit.upm.es/~jantonio/firmadigital/)
+ * [La morada de Vradick: Uso práctico de un certificado digital](http:vradick.blogspot.com/2006/04/uso-prctico-de-certificado-digital.html)
+ * [Utilizar tarjeta criptográfica en GNU/Linux](http:vradick.blogspot.com/2006/01/utilizar-tarjeta-criptogrfica-en.html)
+ * [Instalar driver Omnikey CardMan 2020 usb](http:vradick.blogspot.com/2006/01/instalar-driver-omnikey-cardman-2020.html)
+ * [Instalación lectores C3PO en Linux](http:www.c3po.es/pv_ltc31.html)
+ * [OpenSC-Ceres](http:opensc-ceres.software-libre.org/)
+ * [Opinión de OpenSC-Ceres y FNMT con GNU/Linux](http:www.kriptopolis.org/node/2399)
+ * [Sitio alternativo para descargar OpenSC-Ceres]([http:oasis.dit.upm.es/~jantonio/opensc-ceres/)
+ * [Soporte GNU/Linux para e-DNI en Ministerio Interior] (http:www.dnielectronico.es/descargas/PKCS11_para_Sistemas_Unix/index.html)
 
 ---
 
