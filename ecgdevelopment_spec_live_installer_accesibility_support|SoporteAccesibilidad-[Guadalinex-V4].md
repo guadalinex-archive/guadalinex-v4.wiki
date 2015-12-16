@@ -73,12 +73,12 @@ Soporte para el sistema de accesibilidad creado para Guadalinex
 
 Consiste en detectar el perfil con el que se ha arrancado y aplicárselo al usuario que se crea durante la instalación. Además es necesario tener en cuenta que cierto perfiles necesitarán alguna configuración extra en el gestor de arranque de la distribución (Grub).
 
-Los cambios que deba hacer el instalador en el gestor de arranque dependerá de los perfiles definidos en el [[system_spec_accesibility_system|sistema de accesibilidad]], de los elementos que configuren y de las posibles opciones de arranque. Aunque, en principio, deberían minimizarse en la medida de lo posible.
+Los cambios que deba hacer el instalador en el gestor de arranque dependerá de los perfiles definidos en el [sistema de accesibilidad](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/ecg:system_spec_accesibility_system%7CSistema_de_accesibilidad-%5BGuadalinex-V4%5D), de los elementos que configuren y de las posibles opciones de arranque. Aunque, en principio, deberían minimizarse en la medida de lo posible.
 
 Soporte de accesibilidad en el propio instalador
 ==
 
-Simplemente hay que tener en cuenta las recomendaciones hechas en la [[system_spec_accesibility_for_development|ayuda para desarrollo accesible]], para garantizar esos mínimos de accesibilidad requeridos.
+Simplemente hay que tener en cuenta las recomendaciones hechas en la [ayuda para desarrollo accesible](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/ecg:system_spec_accesibility_for_development%7CAyuda_para_desarrollo_accesible-%5BGuadalinex-V4%5D), para garantizar esos mínimos de accesibilidad requeridos.
 
 Implementación
 ===
