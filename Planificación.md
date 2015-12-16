@@ -29,7 +29,7 @@ Inicio Proyecto: 14 de Septiembre de 2006
 		<td>4 </td><td>12/10/06 </td><td> - </td><td> - </td>
 	</tr>
 	<tr>
-		<td>5 </td><td>17/10/06 </td><td> - </td><td><strong><a onkeypress="return svchk()" onclick="return svchk()" title="encuentro_de_colaboradores_de_guadalinex" class="wikilink1" href="/webs/guadalinexv4/doku.php?id=encuentro_de_colaboradores_de_guadalinex">Encuentro de colaboradores de GL</a></strong></td>
+		<td>5 </td><td>17/10/06 </td><td> - </td><td><strong><a href="https://github.com/junta-de-andalucia/guadalinex-v4/wiki/Encuentro-de-Colaboradores-de-Guadalinex">Encuentro de colaboradores de GL</a></strong></td>
 	</tr>
 	<tr>
 		<td>5 </td><td>19/10/06 </td><td> - </td><td> Diseño completado </td>
