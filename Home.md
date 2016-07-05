@@ -1,8 +1,7 @@
 Este es el sitio donde desarrollamos la **cuarta edición de Guadalinex**, nombre clave: **Toro**
 (Este nombre se ha decidido mediante una [[encuesta|http://www.guadalinex.org/modules/xoopspoll/pollresults.php?poll_id=14]])
 
-{{ toro_guadalinex_v4.jpg?200}}
-
+<img src="/media/toro_guadalinex_v4.jpg" width="200" />
 
 Utilizando herramientas como este [[wiki|http://wiki.splitbrain.org/wiki:dokuwiki]], la [[forja|http://forja.guadalinex.org]], y [[subversion|http://forja.guadalinex.org/repositorio/scm/?group_id=20]] construiremos una distribución, trabajando siempre en abierto. Si estás interesado en colaborar o seguir de cerca el desarrollo del proyecto, entra [[aquí|Recursos disponibles]] para ver las herramientas que tienes a tu disposición.
 

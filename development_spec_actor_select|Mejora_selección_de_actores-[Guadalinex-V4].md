@@ -73,7 +73,8 @@ Para cumplir el segundo requisito, hay que modificar el sistema de selección de
 Para cumplir el tercero, habría que modificar el sistema de detección de eventos. Esta modificación es algo más compleja que la anterior; se basa en la creación de un árbol de dispositivos detectados, donde cada dispositivo físico creará una rama completa del árbol (varios dispositivos lógicos interpretados por HAL). Los actores se configurarán para activarse cuando se encuentre un camino concreto, especificado en forma de conjunto de dispositivos utilizando lo comentado en el segundo requisito.
 
  
-{arbol.png}}
+
+<img src="/media/arbol.png" />
 
 Lo marcado en gris contiene el conjunto de dispositivos lógicos que activan a un actor determinado.
 

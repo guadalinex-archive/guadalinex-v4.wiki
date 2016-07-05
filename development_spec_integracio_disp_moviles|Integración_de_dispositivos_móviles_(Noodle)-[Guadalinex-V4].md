@@ -139,4 +139,6 @@ Se pretende integrar y adaptar los [paquetes Debian](http:download.opengroupware
  Esquema de componentes involucrados 
 ====
 
-{ecg:esquema-sincronizacion-dispositivos.png}}
+
+
+<img src="/media/ecg/esquema-sincronizacion-dispositivos.png" />
