@@ -74,7 +74,7 @@ Para cumplir el tercero, habría que modificar el sistema de detección de event
 
  
 
-<img src="/media/arbol.png" />
+<img src="../media/arbol.png" />
 
 Lo marcado en gris contiene el conjunto de dispositivos lógicos que activan a un actor determinado.
 
