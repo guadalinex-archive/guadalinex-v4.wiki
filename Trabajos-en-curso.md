@@ -41,7 +41,7 @@ Sistemas
    * [Mejora selección de actores](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_actor_select%7CMejora_selecci%C3%B3n_de_actores-%5BGuadalinex-V4%5D)
    * [Nuevo Hardware](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_new_hardware%7CNuevo_Hardware-%5BGuadalinex-V4%5D)
    * [Internacionalización](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/Internacionalizaci%C3%B3n-%5BGuadalinex-V4%5D) 
- * [Sistema de personalización (CDD, dpsyco, artwork ....)|Sistema-de-personalización-(CDD,-dpsyco,-artwork-....)]
+ * [Sistema de personalización (CDD, dpsyco, artwork ....)](Sistema-de-personalización-(CDD,-dpsyco,-artwork-....).md)
  * [Sistema de actualización](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_actualization_system%7CSistema_de_actualizaci%C3%B3n-%5BGuadalinex-V4%5D)
  * [Mejora del sistema de suplementos](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_suplements_improvements%7CMejoras_en_el_sistema_de_suplementos-%5BGuadalinex-V4%5D)
  * [Sistema para el DVD de extras](https://github.com/junta-de-andalucia/guadalinex-v4/wiki/development_spec_dvd_extras%7CSistema_para_el_DVD_de_extras-%5BGuadalinex-V4%5D)
